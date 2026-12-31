@@ -27,6 +27,14 @@ enum ProofStatus: string
     }
 
     /**
+     * Bezeichnung für MoonShine-Felder (Enum).
+     */
+    public function toString(): string
+    {
+        return $this->label();
+    }
+
+    /**
      * Darf der Betreiber (erneut) einen Abzug senden?
      */
     public function canSend(): bool

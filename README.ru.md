@@ -6,6 +6,8 @@
 
 Готовые файлы прикрепляются к заказу в админ-панели, а клиент скачивает их по защищенной ссылке.
 
+![moonshine-order-files: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-order-files/main/docs/images/order-files.png)
+
 ## Возможности
 
 - Раздел «Файлы к заказу» на странице заказа в админ-панели (загрузка, удаление, счетчик скачиваний)

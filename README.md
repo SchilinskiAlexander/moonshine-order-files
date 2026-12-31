@@ -6,6 +6,8 @@ Order files for the MoonShine shop (`schilinskialexander/moonshine-shop`), MoonS
 
 Finished files are attached to the order in the admin, and the customer downloads them via a protected link.
 
+![moonshine-order-files: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-order-files/main/docs/images/order-files.png)
+
 ## Features
 
 - “Order files” section in the order view in the admin (upload, delete, download counter)

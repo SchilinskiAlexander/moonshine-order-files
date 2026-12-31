@@ -6,6 +6,8 @@ Dateien an Bestellungen für den MoonShine-Shop (`schilinskialexander/moonshine-
 
 Fertige Dateien werden im Admin an die Bestellung gehängt, der Kunde lädt sie über einen geschützten Link herunter.
 
+![moonshine-order-files: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-order-files/main/docs/images/order-files.png)
+
 ## Funktionen
 
 - Bereich „Dateien zur Bestellung“ in der Bestellansicht im Admin (Hochladen, Löschen, Download-Zähler)
